@@ -1,0 +1,9 @@
+project: savantenvs/NVEnc
+target: fuzz_hdr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hdr/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_hdr
+    libfuzzer: true
+    timeout: 5

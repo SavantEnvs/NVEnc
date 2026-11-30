@@ -1,0 +1,9 @@
+project: savantenvs/NVEnc
+target: fuzz_chapter
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_chapter/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_chapter
+    libfuzzer: true
+    timeout: 5
