@@ -1,0 +1,9 @@
+project: savantenvs/NVEnc
+target: fuzz_convert_csp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_convert_csp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_convert_csp
+    libfuzzer: true
+    timeout: 5
